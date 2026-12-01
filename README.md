@@ -11,28 +11,24 @@
 </picture>
 
 <p align="center">
-  <a href="[https://github.com/TheComputationalCore/clinic-management-system/actions/workflows/ci.yml](https://github.com/TheComputationalCore/clinic-management-system/actions/workflows/ci.yml)">
-    <img src="[https://img.shields.io/github/actions/workflow/status/TheComputationalCore/clinic-management-system/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI%20Pipeline](https://img.shields.io/github/actions/workflow/status/TheComputationalCore/clinic-management-system/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI%20Pipeline)" alt="CI Pipeline" />
+  <a href="https://github.com/TheComputationalCore/clinic-management-system/actions/workflows/ci.yml">
+    <img src="https://github.com/TheComputationalCore/clinic-management-system/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI Pipeline" />
   </a>
-  <a href="[https://github.com/TheComputationalCore/clinic-management-system/actions/workflows/codeql.yml](https://github.com/TheComputationalCore/clinic-management-system/actions/workflows/codeql.yml)">
-    <img src="[https://img.shields.io/github/actions/workflow/status/TheComputationalCore/clinic-management-system/codeql.yml?branch=main&style=for-the-badge&logo=github&logoColor=white&label=CodeQL%20Security](https://img.shields.io/github/actions/workflow/status/TheComputationalCore/clinic-management-system/codeql.yml?branch=main&style=for-the-badge&logo=github&logoColor=white&label=CodeQL%20Security)" alt="CodeQL Security" />
-  </a>
-  <img src="[https://img.shields.io/badge/Java_17-Spring_Boot_3-6DB33F?style=for-the-badge&logo=springboot&logoColor=white](https://img.shields.io/badge/Java_17-Spring_Boot_3-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)" alt="Java 17 & Spring Boot 3" />
-  <img src="[https://img.shields.io/badge/PostgreSQL-16-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)" alt="PostgreSQL" />
-  <img src="[https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)" alt="Docker Compose" />
-  <a href="LICENSE">
-    <img src="[https://img.shields.io/badge/License-MIT-0284C7?style=for-the-badge](https://img.shields.io/badge/License-MIT-0284C7?style=for-the-badge)" alt="MIT License" />
+  <a href="https://github.com/TheComputationalCore/clinic-management-system/actions/workflows/codeql.yml">
+    <img src="https://github.com/TheComputationalCore/clinic-management-system/actions/workflows/codeql.yml/badge.svg?branch=main" alt="CodeQL Security" />
   </a>
 </p>
 
 <p align="center">
-  <a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-    <img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=820&lines=Role-Based+Access+Control+(RBAC)+%C2%B7+Admin%2C+Doctor+%26+Patient+Portals;Transactional+Appointment+Triage+%26+Digital+Prescription+Workflow;Containerized+Spring+Boot+3+%2B+PostgreSQL+via+Docker+Compose;Automated+CI%2FCD+%26+CodeQL+Static+Application+Security+Testing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=820&lines=Role-Based+Access+Control+(RBAC)+%C2%B7+Admin%2C+Doctor+%26+Patient+Portals;Transactional+Appointment+Triage+%26+Digital+Prescription+Workflow;Containerized+Spring+Boot+3+%2B+PostgreSQL+via+Docker+Compose;Automated+CI%2FCD+%26+CodeQL+Static+Application+Security+Testing)" alt="Animated Feature Ticker" />
-  </a>
+  <code>Java 17</code> · <code>Spring Boot 3</code> · <code>Spring Security 6</code> · <code>PostgreSQL 16</code> · <code>Docker Compose</code> · <code>Thymeleaf</code> · <a href="LICENSE"><code>MIT License</code></a>
 </p>
 
 <p align="center">
-  <em>Containerized multi-role healthcare workflow platform engineered with <strong>Spring Boot 3, Spring Security 6, PostgreSQL, and automated DevSecOps pipelines</strong>—enforcing strict transactional integrity across patient scheduling, clinical triage, and digital prescriptions.</em>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ticker-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/ticker-light.svg" />
+    <img src="assets/ticker-dark.svg" width="860" alt="Animated Feature Ticker" />
+  </picture>
 </p>
 
 <br />
